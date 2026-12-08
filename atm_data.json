@@ -1,0 +1,47 @@
+{
+    "name": "ashutosh",
+    "pin": 1234,
+    "balance": 58000.0,
+    "transactions": [
+        {
+            "type": "Deposit",
+            "amount": 52025.0
+        },
+        {
+            "type": "Withdrawal",
+            "amount": 9632.0
+        },
+        {
+            "type": "Withdrawal",
+            "amount": 42393.0
+        },
+        {
+            "type": "Deposit",
+            "amount": 1593285.0
+        },
+        {
+            "type": "Deposit",
+            "amount": 20315.0
+        },
+        {
+            "type": "Withdrawal",
+            "amount": 400000.0
+        },
+        {
+            "type": "Withdrawal",
+            "amount": 852094.0
+        },
+        {
+            "type": "Withdrawal",
+            "amount": 12365.0
+        },
+        {
+            "type": "Withdrawal",
+            "amount": 309141.0
+        },
+        {
+            "type": "Deposit",
+            "amount": 8000.0
+        }
+    ]
+}
