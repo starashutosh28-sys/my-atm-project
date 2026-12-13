@@ -74,6 +74,7 @@ python atm_banking_system.py
 | JSON File Storage | ❌ | ✅ |
 | Permanent Data Storage | ❌ | ✅ |
 | Data Persistence | ❌ | ✅ |
+
 Through these projects, I learned and practiced:
 
 - Python Variables and Data Types
