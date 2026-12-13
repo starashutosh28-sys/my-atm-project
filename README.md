@@ -63,7 +63,6 @@ Note: Update file and folder names according to your actual repository structure
 
 
 python atm_banking_system.py
-
 📊 Difference Between Both Projects
 
 Feature| Basic ATM| JSON ATM
@@ -74,7 +73,6 @@ Transaction History| ❌| ✅
 JSON File Storage| ❌| ✅
 Permanent Data Storage| ❌| ✅
 Data Persistence| ❌| ✅
-
 🎯 Learning Outcomes
 
 Through these projects, I learned and practiced:
