@@ -44,9 +44,8 @@ Features:
 - IDE: Visual Studio Code
 - Version Control: Git & GitHub
 
-## 📂 Project Structure
+📂 Project Structure
 
-```text
 Python-Tutorial-Project/
 │
 ├── ATM Project/
